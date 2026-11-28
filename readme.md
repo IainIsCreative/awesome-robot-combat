@@ -34,6 +34,7 @@
     - [Radio Control Programming](#radio-control-programming)
     - [ESC Programming and Flashing](#esc-programming-and-flashing)
     - [3D Printer Slicing Software](#3d-printer-slicing-software)
+    - [Event and Tournament Software](#event-and-tournament-software)
 - [Parts Suppliers](#parts-suppliers)
   - [General and Hobby Stores](#general-and-hobby-stores)
   - [U.S and Canada Suppliers](#us-and-canada-suppliers)
@@ -279,6 +280,12 @@ Applications to prepare 3D objects to be printed by FDM printers. Can be used to
 
 - [Prusa Slicer](https://www.prusa3d.com/en/page/prusaslicer_424/) — 3D Slicing Software, for use with Prusa 3D Printers and other FDM Printers.
 - [Ultimaker Cura](https://ultimaker.com/software/ultimaker-cura/) — 3D Slicing Software for FDM printers, with plentiful features and plugins/extensions.
+
+#### Event and Tournament Software
+
+Applications for organisers running robot combat events.
+
+- [BattleScene](https://github.com/iollama/BattleScene) — Free, open-source software for running robot combat meetups: check-in, brackets for each weight class, arena queues with fight timers, venue screens for the crowd, and team sign-up by phone. Self-hosted on free GitHub and Vercel accounts.
 
 ## Parts Suppliers
 
